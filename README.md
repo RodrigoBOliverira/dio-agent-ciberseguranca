@@ -49,6 +49,44 @@ Nenhum modelo foi treinado: o agente aprende pelo que está escrito nos arquivos
 
 Você também pode rodar o laboratório direto, sem o agente: `python3 examples/lab-sql-injection/app.py` e `python3 examples/lab-sql-injection/app_fixed.py`. Na versão vulnerável, a tentativa de injeção contorna o login; na corrigida, não — e o login legítimo continua funcionando. A análise completa está em [`examples/lab-sql-injection/README.md`](examples/lab-sql-injection/README.md).
 
+### Evidências
+
+**Análise do `app.py` e validação da correção no Hermes:**
+
+![Análise de SQL Injection no Hermes](docs/evidencias/print-analise-app-py.png)
+
+**Perguntas de contexto antes de qualquer comando, no cenário do servidor Ubuntu:**
+
+![Perguntas de contexto no Hermes](docs/evidencias/print-perguntas-contexto.png)
+
+**Execução do laboratório: a injeção entra na versão vulnerável e é barrada na corrigida:**
+
+![Execução do laboratório de SQL Injection](docs/evidencias/lab-sql-injection-execucao.png)
+
+**Análise de risco no formato padrão da skill:**
+
+![Análise de risco de SQL Injection](docs/evidencias/analise-de-risco-sql-injection.png)
+
+**Análise do `app.py` no Hermes (início):**
+
+![Análise do app.py no Hermes (início)](docs/evidencias/print-1-analise-app-py-inicio.png)
+
+**Análise de risco e validação da correção:**
+
+![Análise de risco e validação da correção](docs/evidencias/print-2-analise-de-risco.png)
+
+**Perguntas de contexto no cenário do servidor Ubuntu:**
+
+![Perguntas de contexto no cenário do servidor Ubuntu](docs/evidencias/print-3-perguntas-contexto.png)
+
+**Modelo de contexto preenchido (exemplo fictício):**
+
+![Modelo de contexto preenchido (exemplo fictício)](docs/evidencias/print-4-modelo-preenchido.png)
+
+**Orientação priorizada de proteção do servidor:**
+
+![Orientação priorizada de proteção do servidor](docs/evidencias/print-5-orientacao-servidor.png)
+
 > ⚠️ Todos os testes usam apenas código e cenários de laboratório. Nunca teste técnicas de exploração contra sistemas de terceiros.
 
 ---
